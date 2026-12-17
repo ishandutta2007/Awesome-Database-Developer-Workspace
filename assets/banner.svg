@@ -1,0 +1,81 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#131b36"/>
+      <stop offset="100%" stop-color="#0d1528"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#a5f3fc"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Background Animated Orbs (behind text) -->
+  <circle cx="200" cy="80" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;250;200" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;110;80" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1000" cy="240" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;200;240" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Schema Connection Lines (Background) -->
+  <g stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <path d="M 70 250 Q 220 200 360 255 T 650 250 T 950 260 T 1140 230" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="0;-24" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="70" cy="250" r="4" fill="#38bdf8" fill-opacity="0.4"/>
+    <circle cx="360" cy="255" r="4" fill="#a855f7" fill-opacity="0.4"/>
+    <circle cx="650" cy="250" r="4" fill="#38bdf8" fill-opacity="0.4"/>
+    <circle cx="950" cy="260" r="4" fill="#22d3ee" fill-opacity="0.4"/>
+    <circle cx="1140" cy="230" r="4" fill="#a855f7" fill-opacity="0.4"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle -->
+  <g transform="translate(600, 125)" text-anchor="middle">
+    <text y="0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+      Awesome Database Developer Workspace
+    </text>
+    <text y="40" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for Modern Database Engineering
+    </text>
+  </g>
+
+  <!-- Feature Pills (Below Subtitle, never overlapping) -->
+  <g transform="translate(600, 215)" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(-310, 0)">
+      <rect x="-75" y="-16" width="150" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text y="5" fill="#e0f2fe">Database IDEs</text>
+    </g>
+    <g transform="translate(-105, 0)">
+      <rect x="-80" y="-16" width="160" height="32" rx="16" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.45"/>
+      <text y="5" fill="#f3e8ff">Visual Schema Design</text>
+    </g>
+    <g transform="translate(105, 0)">
+      <rect x="-80" y="-16" width="160" height="32" rx="16" fill="#1e293b" stroke="#22d3ee" stroke-opacity="0.45"/>
+      <text y="5" fill="#cffafe">SQL &amp; NoSQL Notebooks</text>
+    </g>
+    <g transform="translate(310, 0)">
+      <rect x="-75" y="-16" width="150" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.45"/>
+      <text y="5" fill="#e0e7ff">Branching &amp; Admin</text>
+    </g>
+  </g>
+</svg>
