@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Workspace (Atlas Data Explorer & Compass Cloud)](https://mongodb.com)**  
-
-  Unified cloud developer workspace for MongoDB Atlas offering visual document browsing, aggregation pipeline building, schema analysis, index recommendations, and AI-assisted query generation.
-
-
-
-- **[Supabase Studio](https://supabase.com)**  
-
-  Spreadsheet-like cloud database workspace and dashboard for PostgreSQL featuring visual table editing, foreign-key relationship views, SQL snippets, RLS policy editors, and realtime log inspection.
-
-
-
-- **[PlanetScale](https://planetscale.com)**  
-
-  Serverless MySQL and Postgres developer platform providing isolated database branches, non-blocking schema deploy requests, visual schema diffs, and built-in query insights.
-
-
-
-- **[Neon](https://neon.tech)**  
-
-  Serverless Postgres workspace built around instant copy-on-write database branching, a web-based SQL editor, auto-scaling compute, and point-in-time branch restoration for preview environments.
-
-
-
-- **[Outerbase](https://outerbase.com)**  
-
-  Modern web-based database interface and collaborative workspace allowing developers to view, edit, query, and build lightweight dashboards and commands directly on top of SQL databases.
-
-
-
-- **[TablePlus](https://tableplus.com)**  
-
-  Fast, native desktop GUI client for macOS, Windows, and Linux supporting PostgreSQL, MySQL, SQLite, Redis, MongoDB, and ClickHouse with inline spreadsheet editing and safe-mode query previews.
-
-
-
-- **[DataGrip (JetBrains)](https://jetbrains.com)**  
-
-  Full-featured cross-platform database IDE offering intelligent context-sensitive SQL completion, refactoring, execution plan visualizers, version control integration, and multi-engine support.
-
-
-
-- **[Studio 3T](https://studio3t.com)**  
-
-  Professional IDE and GUI workspace built specifically for MongoDB featuring visual drag-and-drop query building, SQL-to-MongoDB query translation, schema exploration, and data masking.
-
-
-
-- **[Retool](https://retool.com)**  
-
-  Low-code developer workspace for rapidly connecting to any SQL/NoSQL database or API to build custom internal admin panels, CRUD dashboards, and operational workflows.
-
-
-
-- **[PopSQL](https://popsql.com)**  
-
-  Collaborative SQL editor and team workspace enabling shared query folders, real-time multiplayer editing, interactive charts, and scheduled query runs.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[MongoDB Workspace (Atlas Data Explorer & Compass Cloud)](https://mongodb.com)** | Unified cloud developer workspace for MongoDB Atlas offering visual document browsing, aggregation pipeline building, schema analysis, index recommendations, and AI-assisted query generation. | **Flex:** ~$0.011/hr (~$8–$30/mo cap); **Dedicated (M10):** ~$0.08/hr (~$56–$58/mo) | **M0 Free Forever:** 512 MB storage, shared RAM/vCPU, ~100 ops/sec, 500 max connections, 10 GB in/out per 7 days, 1 free cluster per project, no cloud backups |
+| **[Supabase Studio](https://supabase.com)** | Spreadsheet-like cloud database workspace and dashboard for PostgreSQL featuring visual table editing, foreign-key relationship views, SQL snippets, RLS policy editors, and realtime log inspection. | **Pro:** $25/mo per organization (includes $10/mo compute credit) | **Free Forever:** Up to 2 active projects, 500 MB DB size/project, 50,000 MAUs, 1 GB file storage, 5 GB egress, 500K Edge Function invocations/mo; pauses after 1 week of inactivity |
+| **[PlanetScale](https://planetscale.com)** | Serverless MySQL and Postgres developer platform providing isolated database branches, non-blocking schema deploy requests, visual schema diffs, and built-in query insights. | **Base Plan:** $5/mo (single-node PS-5 Postgres); $15/mo (3-node HA Postgres); $39/mo (Vitess/MySQL) | **No permanent free tier or time-bound free trial** (legacy Hobby tier deprecated; starts at $5/mo entry tier) |
+| **[Neon](https://neon.tech)** | Serverless Postgres workspace built around instant copy-on-write database branching, a web-based SQL editor, auto-scaling compute, and point-in-time branch restoration for preview environments. | **Launch:** $0 base fee + $0.106/CU-hr & $0.35/GB-mo | **Free Forever:** Up to 100 projects, 100 CU-hrs/project/mo (max 2 CU), 1 GB storage/project (20 GB total), 10 branches/project, 5 GB egress/project, auto-suspends after 5 min inactivity |
+| **[Outerbase](https://outerbase.com)** | Modern web-based database interface and collaborative workspace allowing developers to view, edit, query, and build lightweight dashboards and commands directly on top of SQL databases. | **Hobby:** $9/user/mo (billed annually); **Pro:** $25–$30/user/mo | **Free Forever:** 1 database (base), 10 EZQL (AI) queries/mo, transactional DBs only (no data warehouses) |
+| **[TablePlus](https://tableplus.com)** | Fast, native desktop GUI client for macOS, Windows, and Linux supporting PostgreSQL, MySQL, SQLite, Redis, MongoDB, and ClickHouse with inline spreadsheet editing and safe-mode query previews. | **Basic License:** $99 one-time perpetual license (includes 1 year of updates) | **Free Forever (Freemium):** Max 2 open tabs, 2 open windows, 2 advanced filters, 1 metrics board |
+| **[DataGrip (JetBrains)](https://jetbrains.com)** | Full-featured cross-platform database IDE offering intelligent context-sensitive SQL completion, refactoring, execution plan visualizers, version control integration, and multi-engine support. | **Individual (Commercial):** $10.90/mo or $109/yr | **Free for Non-Commercial Use** (hobby/learning/OSS); **30-day free trial** with full, unrestricted IDE & AI access for commercial evaluation |
+| **[Studio 3T](https://studio3t.com)** | Professional IDE and GUI workspace built specifically for MongoDB featuring visual drag-and-drop query building, SQL-to-MongoDB query translation, schema exploration, and data masking. | **Desktop Professional:** $499/user/yr; **Desktop Ultimate:** $699/user/yr | **Community Edition (Free Forever):** Basic shell & auto-completion only (no Visual Query/Aggregation Builder or SQL translation); **14-day free trial** with full Ultimate-tier access |
+| **[Retool](https://retool.com)** | Low-code developer workspace for rapidly connecting to any SQL/NoSQL database or API to build custom internal admin panels, CRUD dashboards, and operational workflows. | **Team:** $10/mo per builder + $5/mo per internal user (billed annually) | **Free Forever:** Up to 5 users total, unlimited web/mobile apps, 500 workflow runs/mo, 5 GB DB & 5 GB file storage, 20 hrs/mo Retool Agents |
+| **[PopSQL](https://popsql.com)** | Collaborative SQL editor and team workspace enabling shared query folders, real-time multiplayer editing, interactive charts, and scheduled query runs. | **Premium:** $19/editor/mo (viewers are always free) | **Free Forever:** Up to 10 queries, 2 database connections, 2 dashboards, 2 weekly schedules, 10 dbt actions, 1-day version history, 1-hr run history |
 
 
 
