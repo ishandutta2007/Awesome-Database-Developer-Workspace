@@ -64,75 +64,75 @@ The broader global Database Management Systems (DBMS) market is estimated at **$
 
 ## 💻 Open-Source GitHub Projects
 
-*(Sorted by GitHub star count, descending)*
+*(Sorted by GitHub Stars_Count, descending)*
 
-- **[Supabase Studio (Self-Hosted)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase Studio (Self-Hosted)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source version of Supabase's web-based PostgreSQL dashboard offering spreadsheet-style table management, SQL editing, visual schema inspection, and local Docker deployment.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that transforms any existing MySQL, PostgreSQL, SQL Server, SQLite, or MariaDB database into a smart spreadsheet workspace with views, forms, and REST/GraphQL APIs.
 
-- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![GitHub_Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Open-source Go backend in a single file with an embedded SQLite database, real-time subscriptions, built-in auth, and a clean admin dashboard UI.
 
-- **[DBeaver Community](https://github.com/dbeaver/dbeaver)** [![GitHub stars](https://img.shields.io/github/stars/dbeaver/dbeaver?style=social&color=white)](https://github.com/dbeaver/dbeaver/stargazers)  
+- **[DBeaver Community](https://github.com/dbeaver/dbeaver)** [![GitHub_Stars](https://img.shields.io/github/stars/dbeaver/dbeaver?style=social&color=white)](https://github.com/dbeaver/dbeaver/stargazers)  
   Universal open-source multi-platform database tool and SQL IDE supporting virtually every database with a JDBC driver, complete with ER diagrams, metadata browsing, and visual data editors.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source business intelligence, visual query builder, and SQL workspace for exploring databases, creating dashboards, and sharing insights.
 
-- **[ToolJet](https://github.com/tooljet/tooljet)** [![GitHub stars](https://img.shields.io/github/stars/tooljet/tooljet?style=social&color=white)](https://github.com/tooljet/tooljet/stargazers)  
+- **[ToolJet](https://github.com/tooljet/tooljet)** [![GitHub_Stars](https://img.shields.io/github/stars/tooljet/tooljet?style=social&color=white)](https://github.com/tooljet/tooljet/stargazers)  
   Open-source low-code framework for building and deploying internal tools and database management interfaces with pre-built connectors for PostgreSQL, MongoDB, MySQL, and Snowflake.
 
-- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Open-source developer framework for building internal admin portals, database GUI dashboards, and custom CRUD tools using JavaScript and direct database connectors.
 
-- **[DrawDB](https://github.com/drawdb-io/drawdb)** [![GitHub stars](https://img.shields.io/github/stars/drawdb-io/drawdb?style=social&color=white)](https://github.com/drawdb-io/drawdb/stargazers)  
+- **[DrawDB](https://github.com/drawdb-io/drawdb)** [![GitHub_Stars](https://img.shields.io/github/stars/drawdb-io/drawdb?style=social&color=white)](https://github.com/drawdb-io/drawdb/stargazers)  
   Free, simple, and intuitive open-source database entity-relationship (ER) diagram editor and SQL generator running directly in the browser.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source data platform that wraps any SQL database with a real-time GraphQL/REST API and an intuitive no-code Data Studio for managing content and schemas.
 
-- **[Budibase](https://github.com/budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
+- **[Budibase](https://github.com/budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/budibase/budibase?style=social&color=white)](https://github.com/budibase/budibase/stargazers)  
   Open-source low-code platform and internal database workspace for creating CRUD apps, admin panels, and automated workflows on top of PostgreSQL, MySQL, MongoDB, and Airtable.
 
-- **[Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio)** [![GitHub stars](https://img.shields.io/github/stars/beekeeper-studio/beekeeper-studio?style=social&color=white)](https://github.com/beekeeper-studio/beekeeper-studio/stargazers)  
+- **[Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio)** [![GitHub_Stars](https://img.shields.io/github/stars/beekeeper-studio/beekeeper-studio?style=social&color=white)](https://github.com/beekeeper-studio/beekeeper-studio/stargazers)  
   Modern, sleek, cross-platform open-source SQL editor and database manager for PostgreSQL, MySQL, SQLite, SQL Server, CockroachDB, and Redshift with tabbed workspaces and saved queries.
 
-- **[ChartDB](https://github.com/chartdb/chartdb)** [![GitHub stars](https://img.shields.io/github/stars/chartdb/chartdb?style=social&color=white)](https://github.com/chartdb/chartdb/stargazers)  
+- **[ChartDB](https://github.com/chartdb/chartdb)** [![GitHub_Stars](https://img.shields.io/github/stars/chartdb/chartdb?style=social&color=white)](https://github.com/chartdb/chartdb/stargazers)  
   Open-source web-based database diagramming and schema visualization tool allowing instant ER diagram generation from a single smart query.
 
-- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
+- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub_Stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
   Open-source database DevSecOps and CI/CD workspace for collaborative SQL reviews, schema migrations, and version control across teams.
 
-- **[RedisInsight](https://github.com/RedisInsight/RedisInsight)** [![GitHub stars](https://img.shields.io/github/stars/RedisInsight/RedisInsight?style=social&color=white)](https://github.com/RedisInsight/RedisInsight/stargazers)  
+- **[RedisInsight](https://github.com/RedisInsight/RedisInsight)** [![GitHub_Stars](https://img.shields.io/github/stars/RedisInsight/RedisInsight?style=social&color=white)](https://github.com/RedisInsight/RedisInsight/stargazers)  
   Official developer GUI for visualizing Redis data structures, profiling commands, and debugging streams and JSON documents.
 
-- **[Adminer](https://github.com/vrana/adminer)** [![GitHub stars](https://img.shields.io/github/stars/vrana/adminer?style=social&color=white)](https://github.com/vrana/adminer/stargazers)  
+- **[Adminer](https://github.com/vrana/adminer)** [![GitHub_Stars](https://img.shields.io/github/stars/vrana/adminer?style=social&color=white)](https://github.com/vrana/adminer/stargazers)  
   Full-featured, single-file PHP database management workspace supporting MySQL, MariaDB, PostgreSQL, SQLite, MS SQL, Oracle, and Elasticsearch with minimal footprint.
 
-- **[DbGate](https://github.com/dbgate/dbgate)** [![GitHub stars](https://img.shields.io/github/stars/dbgate/dbgate?style=social&color=white)](https://github.com/dbgate/dbgate/stargazers)  
+- **[DbGate](https://github.com/dbgate/dbgate)** [![GitHub_Stars](https://img.shields.io/github/stars/dbgate/dbgate?style=social&color=white)](https://github.com/dbgate/dbgate/stargazers)  
   Cross-platform desktop and web database manager supporting MySQL, PostgreSQL, SQL Server, MongoDB, Redis, and SQLite with visual query designers, chart generators, and schema comparisons.
 
-- **[CloudBeaver](https://github.com/dbeaver/cloudbeaver)** [![GitHub stars](https://img.shields.io/github/stars/dbeaver/cloudbeaver?style=social&color=white)](https://github.com/dbeaver/cloudbeaver/stargazers)  
+- **[CloudBeaver](https://github.com/dbeaver/cloudbeaver)** [![GitHub_Stars](https://img.shields.io/github/stars/dbeaver/cloudbeaver?style=social&color=white)](https://github.com/dbeaver/cloudbeaver/stargazers)  
   Lightweight web-based cloud database management workspace built on the DBeaver platform for accessing and querying SQL and NoSQL databases directly from a browser.
 
-- **[Sqlpad](https://github.com/sqlpad/sqlpad)** [![GitHub stars](https://img.shields.io/github/stars/sqlpad/sqlpad?style=social&color=white)](https://github.com/sqlpad/sqlpad/stargazers)  
+- **[Sqlpad](https://github.com/sqlpad/sqlpad)** [![GitHub_Stars](https://img.shields.io/github/stars/sqlpad/sqlpad?style=social&color=white)](https://github.com/sqlpad/sqlpad/stargazers)  
   Web-based SQL editor for running queries and visualizing results across PostgreSQL, MySQL, SQL Server, ClickHouse, and BigQuery.
 
-- **[WhoDB](https://github.com/clidey/whodb)** [![GitHub stars](https://img.shields.io/github/stars/clidey/whodb?style=social&color=white)](https://github.com/clidey/whodb/stargazers)  
+- **[WhoDB](https://github.com/clidey/whodb)** [![GitHub_Stars](https://img.shields.io/github/stars/clidey/whodb?style=social&color=white)](https://github.com/clidey/whodb/stargazers)  
   Lightweight, high-performance open-source database management workspace written in Go and React featuring interactive schema graphs, conversational AI querying, and support for Postgres, MySQL, SQLite, MongoDB, and Redis.
 
-- **[pgAdmin 4](https://github.com/pgadmin-org/pgadmin4)** [![GitHub stars](https://img.shields.io/github/stars/pgadmin-org/pgadmin4?style=social&color=white)](https://github.com/pgadmin-org/pgadmin4/stargazers)  
+- **[pgAdmin 4](https://github.com/pgadmin-org/pgadmin4)** [![GitHub_Stars](https://img.shields.io/github/stars/pgadmin-org/pgadmin4?style=social&color=white)](https://github.com/pgadmin-org/pgadmin4/stargazers)  
   Flagship open-source administration and development platform for PostgreSQL featuring a graphical query tool, visual explain plans, ERD generator, and server monitoring dashboards.
 
-- **[Antares SQL](https://github.com/antares-sql/antares)** [![GitHub stars](https://img.shields.io/github/stars/antares-sql/antares?style=social&color=white)](https://github.com/antares-sql/antares/stargazers)  
+- **[Antares SQL](https://github.com/antares-sql/antares)** [![GitHub_Stars](https://img.shields.io/github/stars/antares-sql/antares?style=social&color=white)](https://github.com/antares-sql/antares/stargazers)  
   Modern, fast open-source SQL client built with Electron and Vue supporting MySQL/MariaDB, PostgreSQL, SQLite, and Firebird.
 
-- **[Querybook](https://github.com/pinterest/querybook)** [![GitHub stars](https://img.shields.io/github/stars/pinterest/querybook?style=social&color=white)](https://github.com/pinterest/querybook/stargazers)  
+- **[Querybook](https://github.com/pinterest/querybook)** [![GitHub_Stars](https://img.shields.io/github/stars/pinterest/querybook?style=social&color=white)](https://github.com/pinterest/querybook/stargazers)  
   Open-source Big Data IDE and collaborative query notebook workspace developed at Pinterest combining a metastore browser with multi-engine SQL execution.
 
-- **[Compass (MongoDB Compass Community)](https://github.com/mongodb-js/compass)** [![GitHub stars](https://img.shields.io/github/stars/mongodb-js/compass?style=social&color=white)](https://github.com/mongodb-js/compass/stargazers)  
+- **[Compass (MongoDB Compass Community)](https://github.com/mongodb-js/compass)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb-js/compass?style=social&color=white)](https://github.com/mongodb-js/compass/stargazers)  
   Official open-source GUI for MongoDB featuring visual schema analysis, aggregation pipeline builder, and index management.
 
 **Frameworks for building custom systems**: Combine **Beekeeper Studio** or **DBeaver** (desktop SQL IDE), **ChartDB** or **DrawDB** (visual schema modeling), **Bytebase** (collaborative web SQL editor and schema reviews), and **Appsmith** or **NocoDB** (internal CRUD admin panels) for a complete, 100% open-source database developer workspace.
@@ -142,7 +142,7 @@ The broader global Database Management Systems (DBMS) market is estimated at **$
 ## 🤝 How to Contribute
 
 1. Fork this repository
-2. Add or update an entry (include official URL, short factual description, pricing/free tier details for SaaS, or GitHub star badge for open-source)
+2. Add or update an entry (include official URL, short factual description, pricing/free tier details for SaaS, or GitHub Stars_Badge for open-source)
 3. Keep descriptions objective and concise
 4. Submit a Pull Request
 
